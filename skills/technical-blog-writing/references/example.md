@@ -36,3 +36,5 @@ Run the same revision with identical inputs and worker resources. Repeat both ca
 ## Editorial check
 
 Keep the new observation separate. The record gives no reason for running C and no basis for describing it as a retry.
+
+If a screenshot is said to show the missing cold run, inspect its worker state, cache setting and elapsed time before updating the table. If the screenshot is inaccessible, explain the access limit and keep the cold comparison open.
