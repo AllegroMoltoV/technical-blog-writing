@@ -18,6 +18,7 @@ In the strategy, connect each reason to evidence. Set the explanation order, pra
 - For each trial, connect the question, choice of conditions, observation and decision. Check for leaked answers, unequal inputs, missing controls and differences from real use. Keep distinct trials separate. Report sequence, motivation and credit only when supported.
 - For a comparison, line up conditions, units, baselines and counterexamples. If the same outcome occurs without the intervention, explain beside the results why its effect remains uncertain. Seek more evidence within scope or narrow the claim. Label hypotheses and untried remedies.
 - Give readers the relevant result inline. Quote safe source text exactly, including unusual spelling. Keep short outputs complete. For longer excerpts omit only whole interior lines with an explicit marker. Keep a changed code block intelligible as a unit. Label translations and retain the original where permitted.
+- For a claim based on an image or PDF, inspect the relevant region or page yourself within authorized access. If you cannot view it, explain the limitation and leave the claim unverified. A caption or another agent's summary alone cannot establish what the figure shows.
 - Link primary sources where they resolve a question. Keep private names, paths, identifiers and secrets out. If a quotation would disclose them, choose a safe excerpt or label a paraphrase. Never pass edited text off as a verbatim log.
 
 ## Draft around the evidence
