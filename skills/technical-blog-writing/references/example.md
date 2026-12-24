@@ -7,6 +7,8 @@ A cache=off worker=cold elapsed=42s
 B cache=on worker=warm elapsed=11s
 ```
 
+If the glossary calls a worker that has already started a “warm worker”, use that phrase in prose and leave `worker=warm` unchanged in the log.
+
 A headline promising a 31-second cache saving would attribute the entire difference to one of two changed conditions. A useful draft can instead show how to separate them.
 
 A third observation arrives without a timestamp or explanation.

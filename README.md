@@ -16,6 +16,8 @@ See the [worked example](skills/technical-blog-writing/references/example.md).
 
 ## Access
 
+Use a supplied glossary for product names. Drafting does not grant access to editing services or publishing accounts.
+
 Works with supplied material. Share only publishable excerpts or label sensitive material clearly. Source checks require access to those sources. The skill does not publish articles. No scripts, credentials or companion skills required.
 
 [MIT license](LICENSE)
