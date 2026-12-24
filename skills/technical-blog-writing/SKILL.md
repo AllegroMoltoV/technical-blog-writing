@@ -22,6 +22,8 @@ In the strategy, connect each reason to evidence. Set the explanation order, pra
 
 ## Draft around the evidence
 
+Check the project glossary when available. Use reader-facing terms in prose, link definitions and preserve identifiers and quoted evidence verbatim. Flag an unfamiliar concept before naming it. Drafting alone never authorizes external editing tools, uploads or publication.
+
 Name the technology and a useful result, decision or action in the title. When the cause remains unknown, lead with a check readers can perform. State the uncertainty early. Use the summary to add conditions or context. Give numbers with their units and comparison.
 
 Connect the reader's problem to the finding in the opening. For a walkthrough, give the intended end state. Define unfamiliar terms at first use. Include only prerequisites and environment details that affect interpretation or reproduction. Put each test result under the heading that promises it. Spend space on unexpected results and the steps to verify them.
